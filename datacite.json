@@ -1,0 +1,32 @@
+{
+  "attributes": {
+    "creators": [
+      {
+        "name": "Packrift LLC"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "Compact Packrift static fit substitution gateway.",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "publicationYear": 2026,
+    "publisher": "Packrift LLC",
+    "relatedIdentifiers": [
+      {
+        "relatedIdentifier": "https://packrift-fit-substitution-matrix.vercel.app/",
+        "relatedIdentifierType": "URL",
+        "relationType": "IsSupplementTo"
+      }
+    ],
+    "titles": [
+      {
+        "title": "Packrift Fit Substitution Gateway"
+      }
+    ],
+    "url": "https://current-fit-substitution-gateway-20.vercel.app/"
+  },
+  "id": "https://current-fit-substitution-gateway-20.vercel.app/",
+  "type": "Dataset"
+}

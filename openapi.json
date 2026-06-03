@@ -1,0 +1,45 @@
+{
+  "info": {
+    "description": "A compact no-auth Packrift gateway for SKU fit and substitution review-candidate counts, family rollups, relationship-type bands, and public sample rows.",
+    "title": "Packrift Fit Substitution Gateway",
+    "version": "1.0.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/data/sample-fit-candidates.jsonl": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "JSONL sample"
+          }
+        },
+        "summary": "Sample fit candidate rows"
+      }
+    },
+    "/data/stats.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Stats JSON"
+          }
+        },
+        "summary": "Fit substitution gateway stats"
+      }
+    },
+    "/sitemap.xml": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Sitemap XML"
+          }
+        },
+        "summary": "Gateway sitemap"
+      }
+    }
+  },
+  "servers": [
+    {
+      "url": "https://current-fit-substitution-gateway-20.vercel.app"
+    }
+  ]
+}

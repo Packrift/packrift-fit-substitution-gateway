@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://current-fit-substitution-gateway-20.vercel.app/sitemap.xml

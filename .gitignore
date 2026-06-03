@@ -1,0 +1,12 @@
+.DS_Store
+.vercel/
+node_modules/
+build-summary.json
+public-route-verification*.json
+post-publish*.json
+agent-manifest-retry*.json
+build_*_gateway.py
+post_publish_*_gateway.py
+verify_*gateway*.py
+vercel.json
+STATUS*.md

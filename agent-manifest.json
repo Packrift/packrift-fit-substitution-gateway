@@ -1,0 +1,65 @@
+{
+  "agent_notes": "Read-only public gateway. No account, login, API key, token, password, passkey, payment, or 2FA is required. Candidate rows are not candidate authorizations, exact-fit claims, current commerce prices, live inventory, checkout rates, freight quotes, delivery promises, carrier-rule-compliance claims, supplier-cost disclosures, margin reports, customer/order/cart/payment systems, private source paths, or private freight sources.",
+  "authentication": {
+    "instructions": null,
+    "required": false,
+    "type": "none"
+  },
+  "categories": [
+    "commerce",
+    "logistics",
+    "packaging",
+    "catalog",
+    "reference"
+  ],
+  "contact": {
+    "email": "farhan@packrift.com",
+    "github": "https://github.com/Packrift",
+    "support_url": "https://packrift.com/pages/contact"
+  },
+  "description": "A compact no-auth Packrift gateway for SKU fit and substitution review-candidate counts, family rollups, relationship-type bands, and public sample rows.",
+  "documentation": "https://current-fit-substitution-gateway-20.vercel.app/llms.txt",
+  "endpoints": [
+    {
+      "description": "Fetch fit substitution gateway counts and boundaries.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/data/stats.json",
+      "response_description": "Public JSON stats for source shape, relationship types, fit score bands, family coverage, product types, and source asset URLs."
+    },
+    {
+      "description": "Fetch sample public Packrift fit candidate rows.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/data/sample-fit-candidates.jsonl",
+      "response_description": "Public-safe source SKU, candidate SKU, fit score, relationship type, and dimension/weight/price-delta snapshots with boundary notes."
+    },
+    {
+      "description": "Enumerate Fit Substitution Gateway URLs.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/sitemap.xml",
+      "response_description": "XML sitemap containing crawlable gateway URLs."
+    }
+  ],
+  "homepage": "https://current-fit-substitution-gateway-20.vercel.app/",
+  "last_updated": "2026-06-03T08:00:35Z",
+  "name": "Packrift Fit Substitution Gateway",
+  "pricing": {
+    "free_tier": {
+      "queries_per_day": null,
+      "queries_per_month": null
+    },
+    "model": "free",
+    "paid_tier": null,
+    "support_url": "https://packrift.com/pages/contact"
+  },
+  "primary_category": "reference",
+  "provider": {
+    "name": "Packrift LLC",
+    "url": "https://packrift.com/"
+  },
+  "schema_version": "agentmanifest-0.3",
+  "spec_version": "agentmanifest-0.3",
+  "version": "1.0.0"
+}

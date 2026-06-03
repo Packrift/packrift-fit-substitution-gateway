@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>Packrift Fit Substitution Gateway</title>
+  <meta name="description" content="Compact public Packrift gateway for the SKU Fit + Substitution Matrix: 2,510 complete approved products, 2,231,322 same-family ordered pairs, and 50,092 published review candidates.">
+  <link rel="canonical" href="https://current-fit-substitution-gateway-20.vercel.app/">
+  <link rel="alternate" type="text/plain" href="https://current-fit-substitution-gateway-20.vercel.app/llms.txt">
+  <link rel="alternate" type="application/json" href="https://current-fit-substitution-gateway-20.vercel.app/agent-manifest.json">
+  <link rel="alternate" type="application/json" href="https://current-fit-substitution-gateway-20.vercel.app/openapi.json">
+  <style>
+    :root { color-scheme: light; --ink:#1c2630; --muted:#52616f; --line:#d8e0e6; --bg:#f7f8fa; --panel:#fff; --accent:#1f6a62; --accent2:#725f19; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: Arial, Helvetica, sans-serif; background:var(--bg); color:var(--ink); line-height:1.45; }
+    header, main, footer { max-width:1160px; margin:0 auto; padding:28px; }
+    header { padding-top:42px; }
+    h1 { font-size:34px; line-height:1.08; margin:0 0 12px; letter-spacing:0; }
+    h2 { font-size:21px; margin:0 0 12px; }
+    p { color:var(--muted); max-width:940px; }
+    a { color:var(--accent); }
+    .stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin:24px 0; }
+    .stat { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px; min-height:84px; }
+    .stat strong { display:block; font-size:26px; color:var(--ink); }
+    .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    .links a { border:1px solid var(--line); border-radius:6px; padding:8px 10px; background:#fff; text-decoration:none; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .panel { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:16px; margin:20px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { text-align:left; border-bottom:1px solid var(--line); padding:8px; vertical-align:top; }
+    th { color:#2e3b46; }
+    @media (max-width:820px) { header, main, footer { padding:20px; } .stats, .grid { grid-template-columns:1fr; } h1 { font-size:28px; } table { font-size:13px; } }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Packrift Fit Substitution Gateway","description":"Compact Packrift gateway for the SKU Fit + Substitution Matrix, including candidate counts, family rollups, and sample review-candidate relationships.","url":"https://current-fit-substitution-gateway-20.vercel.app/","creator":{"@type":"Organization","name":"Packrift LLC","url":"https://packrift.com/"},"publisher":{"@type":"Organization","name":"Packrift LLC","url":"https://packrift.com/"},"isBasedOn":"https://packrift-fit-substitution-matrix.vercel.app/","dateModified":"2026-06-03T08:00:35Z","isAccessibleForFree":true,"variableMeasured":["complete approved products","same-family ordered pair universe","published top-k review candidates","fit score bands","relationship type distribution","absolute volume-delta bands","absolute weight-delta bands","catalog family coverage"],"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://current-fit-substitution-gateway-20.vercel.app/data/stats.json"},{"@type":"DataDownload","encodingFormat":"application/x-ndjson","contentUrl":"https://current-fit-substitution-gateway-20.vercel.app/data/sample-fit-candidates.jsonl"},{"@type":"DataDownload","encodingFormat":"text/html","contentUrl":"https://packrift-fit-substitution-matrix.vercel.app/"}],"measurementTechnique":"Static summarization of public-safe Packrift fit/substitution review candidates from the existing SKU Fit + Substitution Matrix."}</script>
+</head>
+<body>
+  <header>
+    <h1>Packrift Fit Substitution Gateway</h1>
+    <p>Compact host-level gateway for the Packrift SKU Fit + Substitution Matrix. It gives crawlers and agents a small public map of fit-score, same-family review-candidate, and relationship-type signals without duplicating the full 2,547-URL matrix.</p>
+    <div class="links">
+      <a href="https://packrift-fit-substitution-matrix.vercel.app/">Full matrix</a>
+      <a href="https://packrift-fit-substitution-matrix.vercel.app/methodology">Methodology</a>
+      <a href="/llms.txt">llms.txt</a>
+      <a href="/agent-manifest.json">Agent Manifest</a>
+      <a href="/openapi.json">OpenAPI</a>
+      <a href="/data/stats.json">Stats JSON</a>
+      <a href="/data/sample-fit-candidates.jsonl">Sample JSONL</a>
+    </div>
+  </header>
+  <main>
+    <div class="stats">
+      <div class="stat"><strong>2,510</strong>complete approved products</div>
+      <div class="stat"><strong>2,231,322</strong>same-family ordered pairs</div>
+      <div class="stat"><strong>50,092</strong>published review candidates</div>
+      <div class="stat"><strong>2,547</strong>full-matrix sitemap URLs</div>
+    </div>
+    <section class="panel">
+      <h2>Sample Review Candidates</h2>
+      <table><thead><tr><th>Source SKU</th><th>Candidate SKU</th><th>Type</th><th>Fit Score</th><th>Volume Delta %</th><th>Weight Delta %</th></tr></thead><tbody><tr><td><a href="https://packrift.com/products/9-25x6x5-clear-plastic-stack-hang-bins-space-saving-storage-case-of-12">BINP0965CL</a></td><td><a href="https://packrift.com/products/9-25x6x5-black-plastic-stack-hang-bins-space-saving-parts-storage-case-of-12">BINP0965K</a></td><td>Larger Same Family Candidate</td><td>100</td><td>0</td><td>0</td></tr>
+<tr><td><a href="https://packrift.com/products/9-25x6x5-black-plastic-stack-hang-bins-space-saving-parts-storage-case-of-12">BINP0965K</a></td><td><a href="https://packrift.com/products/9-25x6x5-clear-plastic-stack-hang-bins-space-saving-storage-case-of-12">BINP0965CL</a></td><td>Larger Same Family Candidate</td><td>100</td><td>0</td><td>0</td></tr>
+<tr><td><a href="https://packrift.com/products/10-3-4-x-8-1-4-x-7-blue-plastic-stack-hang-bins-case-of-6">BINP1087B</a></td><td><a href="https://packrift.com/products/10-3-4-x-8-1-4-x-7-yellow-plastic-stack-hang-bins-case-of-6">BINP1087Y</a></td><td>Larger Same Family Candidate</td><td>100</td><td>0</td><td>0.25</td></tr>
+<tr><td><a href="https://packrift.com/products/10-3-4-x-8-1-4-x-7-green-plastic-stack-hang-bins-case-of-6">BINP1087G</a></td><td><a href="https://packrift.com/products/10-3-4-x-8-1-4-x-7-yellow-plastic-stack-hang-bins-case-of-6">BINP1087Y</a></td><td>Larger Same Family Candidate</td><td>100</td><td>0</td><td>-0.25</td></tr>
+<tr><td><a href="https://packrift.com/products/10-3-4-x-8-1-4-x-7-yellow-plastic-stack-hang-bins-case-of-6">BINP1087Y</a></td><td><a href="https://packrift.com/products/10-3-4-x-8-1-4-x-7-blue-plastic-stack-hang-bins-case-of-6">BINP1087B</a></td><td>Larger Same Family Candidate</td><td>100</td><td>0</td><td>-0.25</td></tr>
+<tr><td><a href="https://packrift.com/products/10-3-4-x-8-1-4-x-7-yellow-plastic-stack-hang-bins-case-of-6">BINP1087Y</a></td><td><a href="https://packrift.com/products/10-3-4-x-8-1-4-x-7-green-plastic-stack-hang-bins-case-of-6">BINP1087G</a></td><td>Larger Same Family Candidate</td><td>100</td><td>0</td><td>0.25</td></tr>
+<tr><td><a href="https://packrift.com/products/10-7-8-x-11-x-5-green-plastic-stack-hang-bins-case-of-6">BINP1111G</a></td><td><a href="https://packrift.com/products/10-7-8-x-11-x-5-red-plastic-stack-hang-bins-6-pack">BINP1111R</a></td><td>Larger Same Family Candidate</td><td>100</td><td>0</td><td>0</td></tr>
+<tr><td><a href="https://packrift.com/products/10-7-8-x-11-x-5-red-plastic-stack-hang-bins-6-pack">BINP1111R</a></td><td><a href="https://packrift.com/products/10-7-8-x-11-x-5-green-plastic-stack-hang-bins-case-of-6">BINP1111G</a></td><td>Larger Same Family Candidate</td><td>100</td><td>0</td><td>0</td></tr>
+<tr><td><a href="https://packrift.com/products/10-7-8-x-4-1-8-x-4-blue-plastic-stack-hang-bins-case-of-12">BINP1144B</a></td><td><a href="https://packrift.com/products/10-7-8-x-4-1-8-x-4-black-plastic-stack-hang-bins-case-of-12">BINP1144K</a></td><td>Larger Same Family Candidate</td><td>100</td><td>0</td><td>0</td></tr>
+<tr><td><a href="https://packrift.com/products/10-7-8-x-4-1-8-x-4-black-plastic-stack-hang-bins-case-of-12">BINP1144K</a></td><td><a href="https://packrift.com/products/10-7-8-x-4-1-8-x-4-blue-plastic-stack-hang-bins-case-of-12">BINP1144B</a></td><td>Larger Same Family Candidate</td><td>100</td><td>0</td><td>0</td></tr>
+<tr><td><a href="https://packrift.com/products/10-7-8-x-5-1-2-x-5-blue-plastic-stack-hang-bin-case-of-12">BINP1155B</a></td><td><a href="https://packrift.com/products/10-7-8-x-5-1-2-x-5-black-plastic-stack-hang-bins-case-of-12">BINP1155K</a></td><td>Larger Same Family Candidate</td><td>100</td><td>0</td><td>-0.22</td></tr>
+<tr><td><a href="https://packrift.com/products/10-7-8-x-5-1-2-x-5-black-plastic-stack-hang-bins-case-of-12">BINP1155K</a></td><td><a href="https://packrift.com/products/10-7-8-x-5-1-2-x-5-blue-plastic-stack-hang-bin-case-of-12">BINP1155B</a></td><td>Larger Same Family Candidate</td><td>100</td><td>0</td><td>0.22</td></tr>
+<tr><td><a href="https://packrift.com/products/14-3-4-x-8-1-4-x-7-blue-plastic-stack-hang-bins-case-of-12">BINP1487B</a></td><td><a href="https://packrift.com/products/14-75-x-8-25-x-7-green-plastic-stack-hang-bins-case-of-12">BINP1487G</a></td><td>Larger Same Family Candidate</td><td>100</td><td>0</td><td>0.1</td></tr>
+<tr><td><a href="https://packrift.com/products/14-75-x-8-25-x-7-green-plastic-stack-hang-bins-case-of-12">BINP1487G</a></td><td><a href="https://packrift.com/products/14-3-4-x-8-1-4-x-7-blue-plastic-stack-hang-bins-case-of-12">BINP1487B</a></td><td>Larger Same Family Candidate</td><td>100</td><td>0</td><td>-0.1</td></tr></tbody></table>
+    </section>
+    <section class="grid">
+      <div class="panel"><h2>Relationship Types</h2><table><tr><th>Near Size Same Family Candidate</th><td>20,798</td></tr>
+<tr><th>Same Family Review Candidate</th><td>18,052</td></tr>
+<tr><th>Larger Same Family Candidate</th><td>11,242</td></tr></table></div>
+      <div class="panel"><h2>Fit Score Bands</h2><table><tr><th>80 90</th><td>20,509</td></tr>
+<tr><th>90 95</th><td>14,185</td></tr>
+<tr><th>Below 80</th><td>11,992</td></tr>
+<tr><th>95 100</th><td>3,406</td></tr></table></div>
+      <div class="panel"><h2>Family Coverage</h2><table><tr><th>Boxes</th><td>1,303</td></tr>
+<tr><th>Mailers</th><td>684</td></tr>
+<tr><th>Poly Bags</th><td>222</td></tr>
+<tr><th>Labels</th><td>94</td></tr>
+<tr><th>Strapping</th><td>62</td></tr>
+<tr><th>Other</th><td>53</td></tr>
+<tr><th>Tags</th><td>45</td></tr>
+<tr><th>Void Fill</th><td>35</td></tr>
+<tr><th>Tape</th><td>12</td></tr></table></div>
+      <div class="panel"><h2>Product Types</h2><table><tr><th>Boxes   Corrugated</th><td>1,126</td></tr>
+<tr><th>Boxes   Mailers</th><td>624</td></tr>
+<tr><th>Bags   Poly</th><td>240</td></tr>
+<tr><th>Bins, Shelving &amp; Storage</th><td>184</td></tr>
+<tr><th>Chipboard Cartons</th><td>101</td></tr>
+<tr><th>Bubble, Foam &amp; Cushioning</th><td>72</td></tr>
+<tr><th>Envelopes &amp; Mailers</th><td>62</td></tr>
+<tr><th>Edge Protectors</th><td>62</td></tr>
+<tr><th>Cold Packs</th><td>23</td></tr>
+<tr><th>Papers, Newsprint &amp; Tissue</th><td>5</td></tr>
+<tr><th>Material Handling</th><td>5</td></tr>
+<tr><th>Warehouse Supplies</th><td>3</td></tr></table></div>
+      <div class="panel"><h2>Volume Delta Bands</h2><table><tr><th>0 10</th><td>21,881</td></tr>
+<tr><th>10 25</th><td>17,538</td></tr>
+<tr><th>25 50</th><td>7,166</td></tr>
+<tr><th>50+</th><td>3,507</td></tr></table></div>
+      <div class="panel"><h2>Weight Delta Bands</h2><table><tr><th>0 10</th><td>21,077</td></tr>
+<tr><th>10 25</th><td>15,653</td></tr>
+<tr><th>25 50</th><td>8,219</td></tr>
+<tr><th>50+</th><td>5,143</td></tr></table></div>
+    </section>
+    <section>
+      <h2>Boundary</h2>
+      <p>This is a static Packrift-owned review-candidate reference gateway. It does not approve substitutes, promise exact fit, claim current commerce price, claim live inventory, quote checkout or freight, promise delivery, expose supplier cost or margin, publish customer/order/cart/payment data, or claim carrier-rule compliance. Packrift.com remains the source of truth for live buying, price, availability, shipping, delivery, and approval decisions.</p>
+    </section>
+  </main>
+  <footer><p>Generated 2026-06-03T08:00:35Z from the verified Packrift SKU Fit + Substitution Matrix.</p></footer>
+</body>
+</html>

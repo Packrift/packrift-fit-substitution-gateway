@@ -1,0 +1,23 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@type": "dcat:Dataset",
+  "dcat:distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": "https://current-fit-substitution-gateway-20.vercel.app/data/stats.json",
+      "dct:format": "application/json"
+    },
+    {
+      "@type": "dcat:Distribution",
+      "dcat:downloadURL": "https://current-fit-substitution-gateway-20.vercel.app/data/sample-fit-candidates.jsonl",
+      "dct:format": "application/x-ndjson"
+    }
+  ],
+  "dcat:landingPage": "https://current-fit-substitution-gateway-20.vercel.app/",
+  "dct:isReferencedBy": "https://packrift-fit-substitution-matrix.vercel.app/",
+  "dct:modified": "2026-06-03T08:00:35Z",
+  "dct:title": "Packrift Fit Substitution Gateway"
+}

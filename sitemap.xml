@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/methodology/</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/robots.txt</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/sitemap.xml</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/llms.txt</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/llms-full.txt</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/agent-manifest.json</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/.well-known/agent-manifest.json</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/openapi.json</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/.well-known/openapi.json</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/.well-known/ai-plugin.json</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/data/stats.json</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/data/sample-fit-candidates.jsonl</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/data/manifest.json</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/datapackage.json</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/dcat.jsonld</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/datacite.json</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/CITATION.cff</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/checksums.sha256</loc><lastmod>2026-06-03</lastmod></url>
+  <url><loc>https://current-fit-substitution-gateway-20.vercel.app/b6e82b2d2b5f4e37a0f93d3b31a25a88.txt</loc><lastmod>2026-06-03</lastmod></url>
+</urlset>

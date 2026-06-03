@@ -1,0 +1,21 @@
+{
+  "files": [
+    "/",
+    "/methodology/",
+    "/data/stats.json",
+    "/data/sample-fit-candidates.jsonl",
+    "/agent-manifest.json",
+    "/openapi.json",
+    "/llms.txt",
+    "/llms-full.txt"
+  ],
+  "full_matrix": "https://packrift-fit-substitution-matrix.vercel.app/",
+  "gateway_sitemap_url_count": 20,
+  "generated_at": "2026-06-03T08:00:35Z",
+  "published_top_k_relationships": 50092,
+  "sample_count": 40,
+  "site": "https://current-fit-substitution-gateway-20.vercel.app",
+  "source_complete_approved_products": 2510,
+  "source_sitemap_url_count": 2547,
+  "title": "Packrift Fit Substitution Gateway"
+}

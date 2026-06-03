@@ -1,0 +1,18 @@
+{
+  "api": {
+    "is_user_authenticated": false,
+    "type": "openapi",
+    "url": "https://current-fit-substitution-gateway-20.vercel.app/openapi.json"
+  },
+  "auth": {
+    "type": "none"
+  },
+  "contact_email": "farhan@packrift.com",
+  "description_for_human": "Public Packrift static SKU fit and substitution review-candidate gateway.",
+  "description_for_model": "Read Packrift public SKU fit/substitution review-candidate stats and sample rows without authentication.",
+  "legal_info_url": "https://packrift.com/policies/terms-of-service",
+  "logo_url": "https://current-fit-substitution-gateway-20.vercel.app/favicon.svg",
+  "name_for_human": "Packrift Fit Gateway",
+  "name_for_model": "packrift_fit_substitution_gateway",
+  "schema_version": "v1"
+}
